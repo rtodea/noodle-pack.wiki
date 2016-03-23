@@ -9,7 +9,7 @@ Coding practices:
 * modules/plugins for web scrappers/api
 
 Tools:
-* JavaScript
+* JavaScript (NodeJS with ES6)
 
 Input requirements:
 * buget (how much are you willing to pay) + buffer (how much are you willing to overlook)
